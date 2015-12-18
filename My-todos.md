@@ -27,7 +27,6 @@
     --> look for doxygen integration
 - Make a CE2D2 config header from CMake that supplies version etc? (at least version is not unuseful)
 - Write into the readme that C++11 is used.
-- coala? yeah why not
 - Allow to disable checks??? (in OrthogonalProjection, the checks inside
   on_update() which checks for right vectors etc.)
   --> Maybe using here also a lazy evaluation system that is triggered automatically
@@ -50,8 +49,6 @@
   independent from each other in matters of headers and inclusion.
 - Install target
 - Logo?
-- Rename custom boost-called asserts (BOOST_###) to CE3D2? (CE3D2_CHECK_VECTORS_BLA)
-  --> YES
 
 0.2
 - some codestyle rules? at least the special stuff like test layout maybe?
