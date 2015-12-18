@@ -26,7 +26,6 @@
 - Guides!!!
     --> look for doxygen integration
 - Make a CE2D2 config header from CMake that supplies version etc? (at least version is not unuseful)
-- Write into the readme that C++11 is used.
 - Allow to disable checks??? (in OrthogonalProjection, the checks inside
   on_update() which checks for right vectors etc.)
   --> Maybe using here also a lazy evaluation system that is triggered automatically
