@@ -8,16 +8,14 @@
   but anyway).
   EDIT: After thinking again: I vote this again up +1 (means implementing
   directly into the Model)
-- Custom Matrix transformation (this is a must-have)
-- Rotation transformation
-- (Non-linear) transformation chain
+
 - Linear transformation chain (orientate on CE3D)
 - Text(Buffer)Renderer (overthink the name), Printer comes later in 0.2
     Think about the format where to render on (array, complete string with \n, ...)
 - Predefined models (cube, plane, circle, cylinder, pyramid)
     = Construction functions in CE3D2::Models::cube() etc.
-- doxygen
-- full documentation (also template parameters)
+
+
 - to check: what was the problem with using boost < 1.50? I remember it was
   something wrong when using C++11. Let's look when the travis builds crash :)
     --> if no problems on travis, move this issue to 0.2
@@ -44,10 +42,8 @@
 - "Super-header"
   --> Includes all CE3D2 stuff so user only needs `#include <CE3D2>`
       for installation
-- Include headers directly even if parent includes it, so files keep being
-  independent from each other in matters of headers and inclusion.
+
 - Install target
-- Logo?
 
 0.2
 - some codestyle rules? at least the special stuff like test layout maybe?
